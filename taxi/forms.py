@@ -2,7 +2,7 @@ from crispy_forms.helper import FormHelper
 from django import forms
 from django.contrib.auth import get_user_model
 
-from .models import Car, Manufacturer
+from taxi.models import Car, Manufacturer
 
 
 class CarForm(forms.ModelForm):
